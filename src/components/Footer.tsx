@@ -103,7 +103,7 @@ const Footer = ({ onAdminClick }: FooterProps) => {
         <div className="border-t border-white/10 mt-10 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-white/40 text-sm">
-              © {new Date().getFullYear()} Milestone Institute TV. All rights reserved. Learn, Grow &amp; Thrive.
+              © {new Date().getFullYear()} Milestone Institute TV. All rights reserved. Learn, Grow &amp; Thrive. 🎬
             </p>
             <div className="flex gap-6 text-sm">
               <Link to="/privacy-policy" className="text-white/40 hover:text-white transition-colors">
